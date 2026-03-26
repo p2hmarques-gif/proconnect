@@ -1,0 +1,70 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  text-align: center;
+  background: #f4f6f8;
+}
+
+header {
+  background: #0a2540;
+  color: white;
+  padding: 20px;
+}
+
+.hero {
+  padding: 40px;
+  background: #4caf50;
+  color: white;
+}
+
+button {
+  padding: 12px;
+  margin: 5px;
+  background: #25d366;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+  display: block;
+  width: 80%;
+  margin: 10px auto;
+  padding: 10px;
+}
+
+.chat {
+  background: white;
+  padding: 20px;
+}
+
+#chatBox {
+  margin: 10px;
+  padding: 10px;
+  background: #eee;
+}
+
+.whatsapp-fixo {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  padding: 15px;
+  border-radius: 50%;
+  color: white;
+  cursor: pointer;
+}

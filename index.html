@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>ProConnect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🔗 ProConnect</h1>
+  <p>Conectando você aos melhores profissionais</p>
+</header>
+
+<section class="hero">
+  <h2>Encontre profissionais em minutos</h2>
+  <button onclick="scrollToForm()">Solicitar Serviço</button>
+</section>
+
+<section class="servicos">
+  <h2>Serviços</h2>
+  <div class="cards">
+    <div class="card">⚡ Eletricista</div>
+    <div class="card">🚿 Encanador</div>
+    <div class="card">🧹 Diarista</div>
+  </div>
+</section>
+
+<section class="formulario" id="formulario">
+  <h2>Solicite um serviço</h2>
+
+  <input type="text" id="nome" placeholder="Seu nome">
+  <select id="servico">
+    <option>Selecione o serviço</option>
+    <option>Eletricista</option>
+    <option>Encanador</option>
+    <option>Diarista</option>
+  </select>
+
+  <input type="text" id="bairro" placeholder="Seu bairro">
+  <textarea id="problema" placeholder="Descreva o problema"></textarea>
+
+  <button onclick="enviarPedido()">Enviar pedido</button>
+</section>
+
+<!-- ABAS DE CONTATO -->
+<section class="contato">
+  <h2>Fale com a ProConnect</h2>
+
+  <button onclick="mensagemCliente()">Sou Cliente</button>
+  <button onclick="mensagemProfissional()">Sou Profissional</button>
+</section>
+
+<!-- CHAT SIMPLES -->
+<section class="chat">
+  <h2>Atendimento rápido</h2>
+  <div id="chatBox"></div>
+
+  <button onclick="resposta('eletricista')">⚡ Eletricista</button>
+  <button onclick="resposta('encanador')">🚿 Encanador</button>
+</section>
+
+<!-- BOTÃO FLUTUANTE -->
+<div class="whatsapp-fixo" onclick="abrirWhatsApp()">💬</div>
+
+<footer>
+  <p>📍 Ferraz e região</p>
+</footer>
+
+<script src="C:\Users\p1hma\OneDrive\Desktop\projeto\proconnect_initi\js"></script>
+</body>
+</html>
